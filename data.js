@@ -113,22 +113,10 @@ recruit: {
       photo: "images/Members/seo_jungbae.jpg",
     },
     {
-      name:  "이서용 (SeoYong Lee)",
-      role:  "Undergraduate Student",
-      email: "ibluesky304@gmail.com",
-      photo: "images/Members/lee_seoyong.png",
-    },
-    {
       name:  "이근영 (Geunyoung Lee)",
       role:  "Undergraduate Student",
       email: "qjvdls@kangnam.ac.kr",
       photo: "images/Members/lee_geunyoung.jpg",
-    },
-    {
-      name:  "서동훈 (Dong Hun Seo)",
-      role:  "Undergraduate Student",
-      email: "sdhboseok123@gmail.com",
-      photo: "images/Members/seo_donghun.png",
     },
    {
       name:  "김은호 (Eunho Kim)",
@@ -146,6 +134,8 @@ recruit: {
       { name: "최현수", period: "2023.03.01 – 2025.02.18", note: "2025 DGIST 박사과정 진학" },
     ],
     undergraduate: [  // 학부연구생 출신
+      { name: "이서용", period: "2025.11.18 – 2026.12.08", note: "" },
+      { name: "서동훈", period: "2026.03.27 – 2026.12.08", note: "" },
       { name: "최호진", period: "2025.01.01 – 2025.12.14", note: "2026 Applied Materials" },
       { name: "김명서", period: "2024.01.01 – 2025.08.31", note: "" },
       { name: "안정기", period: "2024.01.01 – 2024.12.31", note: "2025 (주)마이크로투나노" },
